@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu Perfil - LinkedIn Clone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="header-left">
+      <div class="logo">in</div>
+      <input type="text" placeholder="Pesquisar">
+    </div>
+    <div class="header-right">
+      <a href="#">Início</a>
+      <a href="#">Minha rede</a>
+      <a href="#">Vagas</a>
+      <a href="#">Mensagens</a>
+      <a href="#">Notificações</a>
+      <a href="#">Eu ▼</a>
+    </div>
+  </header>
+
+  <!-- LAYOUT PRINCIPAL -->
+  <main class="profile-layout">
+
+    <!-- COLUNA CENTRAL (Perfil) -->
+    <section class="profile-page">
+      <!-- Cabeçalho do perfil -->
+      <section class="profile-header">
+      <!-- CAPA -->
+<div class="cover" id="cover" style="background-image: url('img/Linguagens-de-programacao-quais-as-melhores-empresas-usam-.jpg');">
+  <label for="coverUpload" class="upload-btn">📷 Alterar capa</label>
+  <input type="file" id="coverUpload" accept="image/*">
+</div>
+
+<!-- FOTO DE PERFIL -->
+<div class="profile-pic-wrapper">
+  <img id="profilePic" src="img/aham.jpg" alt="Foto de Perfil">
+  <label for="profileUpload" class="upload-profile-btn">📷</label>
+  <input type="file" id="profileUpload" accept="image/*">
+</div>
+
+
+          <h1>Evandro Duarte</h1>
+          <h2>Desenvolvedor Frontend | React | JavaScript</h2>
+          <p>Porto Alegre, Brasil • <a href="#">500+ conexões</a></p>
+          <div class="profile-actions">
+            <button class="connect">Conectar</button>
+            <button class="message">Mensagem</button>
+            <button class="more">Mais</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Seções -->
+      <section class="card">
+        <h3>Sobre</h3>
+        <p>Sou desenvolvedor frontend apaixonado por criar interfaces modernas e responsivas.
+        Tenho experiência com React, JavaScript, HTML, CSS e já atuei em diversos projetos web.</p>
+      </section>
+
+      <section class="card">
+        <h3>Atividades</h3>
+        <p>Evandro compartilhou uma publicação recentemente</p>
+        <div class="post-preview">
+          <p>🚀 Concluí um projeto incrível em React! Confira no meu GitHub.</p>
+        </div>
+      </section>
+
+      <section class="card">
+        <h3>Experiência</h3>
+        <div class="experience-item">
+          <h4>Desenvolvedor Frontend</h4>
+          <p>REDE CALÁBRIA • 2025 - Atual</p>
+          <p>Programando Programas e Estilizando Sites</p>
+        </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h3>Formação acadêmica</h3>
+        <div class="education-item">
+          <h4>E.E.E.M ALBERTO TORRES</h4>
+          <p>CURSANDO O PRIMEIRO ANO DO ENSINO MÉDIO • 2015 - 2027</p>
+        </div>
+      </section>
+
+      <section class="card">
+        <h3>Competências</h3>
+        <ul class="skills">
+          <li>React</li>
+          <li>JavaScript</li>
+          <li>CSS</li>
+          <li>HTML</li>
+          <li>Git</li>
+        </ul>
+      </section>
+    </section>
+
+    <!-- COLUNA DIREITA -->
+    <aside class="sidebar-right">
+      <div class="card">
+        <img src="https://media.licdn.com/media/AAYABATPAAgAAQAAAAAAAKwYrfHUPkoBQGmwnaG71Ps_5Q.png" alt="Anúncio">
+        <p>Experimente o LinkedIn Premium por 1 mês grátis!</p>
+      </div>
+
+ <div class="card">
+  <h3>Conheça Perfis Premium</h3>
+  <ul class="connections">
+    <li>
+      <img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e" alt="perfil premium">
+      <span>Maria Souza – Executiva Premium</span>
+      <button>Conectar</button>
+    </li>
+    <li>
+      <img src="https://images.unsplash.com/photo-1603415526960-f7e0328c63b1" alt="perfil premium">
+      <span>João Pereira – Consultor Premium</span>
+      <button>Conectar</button>
+    </li>
+    <li>
+      <img src="https://images.unsplash.com/photo-1595152772835-219674b2a8a6" alt="perfil premium">
+      <span>Ana Clara – Empreendedora Premium</span>
+      <button>Conectar</button>
+    </li>
+    <li>
+      <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde" alt="perfil premium">
+      <span>Carlos Silva – CEO Premium</span>
+      <button>Conectar</button>
+    </li>
+    <li>
+      <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1" alt="perfil premium">
+      <span>Fernanda Lima – Criativa Premium</span>
+      <button>Conectar</button>
+    </li>
+    <li>
+      <img src="https://images.unsplash.com/photo-1544723795-3fb6469f5b39" alt="perfil premium">
+      <span>Rafael Gomes – Carreira Premium</span>
+      <button>Conectar</button>
+    </li>
+  </ul>
+
+  <div class="see-more">
+    <a href="#">Ver todos os Premium</a>
+  </div>
+</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
